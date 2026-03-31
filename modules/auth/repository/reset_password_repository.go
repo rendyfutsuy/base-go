@@ -91,6 +91,11 @@ func (repo *authRepository) GetUserByResetPasswordToken(ctx context.Context, tok
 		return user, err
 	}
 
+	// if user not found
+	if user.ID == uuid.Nil {
+		return user, errors.New(constants.AuthTokenInvalidRestart)
+	}
+
 	return user, nil
 }
 
