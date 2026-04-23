@@ -33,7 +33,7 @@
     "smtp_sender_mail":"",
     "smtp_auth_email":"",
     "smtp_password":"",
-    "reset_password_url":"http://localhost:3000/reset-password",
+    "reset_password_url":"http://localhost:3000/reset-password/",
     "validation_scope": "gmail.com|mailinator.com|company.com"
   },
   "redis": {
