@@ -47,7 +47,7 @@ func (s *EmailService) SendPasswordResetEmail(email, session string) error {
 	}
 
 	data := map[string]interface{}{
-		"reset_link": s.resetURL + "?token=" + session,
+		"reset_link": s.resetURL + session, // session is token generate by system
 	}
 
 	if err = tmpl.Execute(&tpl, data); err != nil {
